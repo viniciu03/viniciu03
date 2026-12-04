@@ -57,6 +57,7 @@
 | Projeto | O que é | Stack |
 |---|---|---|
 | [**devjourney**](https://github.com/viniciu03/devjourney) | Plataforma web para acompanhar estudos, projetos, tecnologias e metas semanais | Java · Spring |
+| [**vesper-game**](https://github.com/viniciu03/vesper-game) | Game puzzle desenvolvido para a Feira de Cursos | Python |
 | [**gerenciador-de-tarefas**](https://github.com/viniciu03/gerenciador-de-tarefas) | App mobile de tarefas com API própria | Flutter · Dart · Spring Boot |
 | **Quasar** *(em desenvolvimento)* | Marketplace de moda e streetwear conectando fornecedores e consumidores | — |
 | [**portfolio-vinicius**](https://github.com/viniciu03/portfolio-vinicius) | Meu portfólio pessoal | HTML · CSS · JS |
