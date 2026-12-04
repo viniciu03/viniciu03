@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou o Vinicius 👋</h1>
 <p align="center">
-  <b>DevOps Intern @ Comtele</b> · Estudante de Sistemas de Informação (UNIARA) · Araraquara-SP
+  <b>DevOps Intern @ Comtele</b> · Bacharel em Sistemas de Informação (UNIARA) · Araraquara-SP
 </p>
 
 <p align="center">
